@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "\"` runs its console (bin/console) in the web container,": "\"` يشغّل وحدة التحكم الخاصة به (bin/console) في حاوية الويب،",
+  "` says what the site is; `--run \"": "` يعرض ما هو الموقع؛ `--run \"",
+  "` sets up webship-js with the HR step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات نظام الموارد البشرية؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-orangehrm-project.sh": "`bash cmd-orangehrm-project.sh",
+  "`bash cmd-tools-orangehrm-console.sh": "`bash cmd-tools-orangehrm-console.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a DDEV project of type php served by Apache (PHP 8.3, MariaDB, each container capped at 1 GB); the application answers at https://": "في مشروع DDEV من النوع php يخدمه Apache (PHP 8.3 وMariaDB، وكل حاوية محدودة بـ 1 GB)؛ ويجيب التطبيق على https://",
+  "OrangeHRM": "OrangeHRM",
+  "A builder for HR sites of OrangeHRM (its release, with the test data and the default accounts), and its console tool": "منشئ لمواقع الموارد البشرية بنظام OrangeHRM (إصداره، مع بيانات الاختبار والحسابات الافتراضية)، وأداة وحدة التحكم الخاصة به"
+}
