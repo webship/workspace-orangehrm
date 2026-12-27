@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 (2026-12-27)
+
+- #3 Take the host network lock around `ddev config` and `ddev start`: the builder and its tool hold the lock the
+  dashboard and the core's ddev wrapper hold (`WORKSPACE_DDEV_LOCK` names another file), `lock_wait` in
+  `core/config/plugin.orangehrm.settings.yml` sets how long it waits for it.
+
 ## 1.0.0 (2026-12-21)
 
 - First release: the OrangeHRM builder (`cmd-orangehrm-project.sh`, the release 5.9.1 from its release archive in a
